@@ -1,0 +1,6 @@
+{
+  "name": "Sillage & Spirit",
+  "description": "Perfumery-inspired cocktail flavor pairing wheel structuring drinks across Top, Heart, and Base notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
